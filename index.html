@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saiem Bd Top Up - Free Fire</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+
+ <!-- Header -->
+<header class="bg-white shadow sticky top-0 z-50">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+
+    <!-- Logo + Name -->
+    <div class="flex items-center gap-3">
+      <div class="bg-black text-white font-bold px-4 py-2 rounded">
+        Saiem Bd 
+        Top Up
+      </div>
+
+      <h1 class="text-2xl font-bold text-red-600">
+        Saiem Bd Top Up
+      </h1>
+    </div>
+
+   <!-- Login / Register -->
+<div id="authButtons" class="flex items-center gap-2">
+  <a href="register.html"
+     class="px-4 py-2 bg-gray-100 rounded-lg font-medium hover:bg-gray-200">
+    Register
+  </a>
+
+  <a href="login.html"
+     class="px-4 py-2 bg-red-600 text-white rounded-lg font-medium hover:bg-red-700">
+    Login
+  </a>
+</div>
+
+  </div>
+</header>
+  <!-- Support Bar -->
+  <div class="bg-green-600 text-white py-3 text-center text-sm font-medium">
+    আপনার যেকোনো প্রশ্ন বা সমস্যার সমাধানের জন্য আমরা সবসময় প্রস্তুত। আমাদের সাথে যোগাযোগ করতে মেসেজ করুণ হোয়াটসঅ্যাপ: <a href="https://wa.me/8801976327934" class="underline">01976327934</a>
+  </div>
+
+  <div class="max-w-6xl mx-auto px-4 py-8">
+
+    <h2 class="text-3xl font-bold text-center mb-8">Free Fire Top Up</h2>
+
+    <!-- All 5 Products -->
+   <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+
+
+
+      <div onclick="goToTopup()" class="bg-white rounded-2xl overflow-hidden shadow hover:shadow-xl cursor-pointer">
+
+        <img src="https://via.placeholder.com/300x200/8B0000/fff?text=UID+TopUp" class="w-full h-40 object-cover">
+
+        <div class="p-4 text-center">
+
+          <h3 class="font-bold">UID TopUp</h3>
+
+          <p class="text-sm text-gray-500">Free Fire</p>
+
+        </div>
+
+      </div>
+
+
+
+    <div onclick="window.location.href='weekly.html'" class="bg-white rounded-2xl overflow-hidden shadow hover:shadow-xl cursor-pointer">
+
+        <img src="https://via.placeholder.com/300x200/8B0000/fff?text=Weekly+Monthly" class="w-full h-40 object-cover">
+
+        <div class="p-4 text-center">
+
+          <h3 class="font-bold">Weekly/Monthly</h3>
+
+        </div>
+
+      </div>
+
+
+
+      <div onclick="window.location.href='levelup.html'" class="bg-white rounded-2xl overflow-hidden shadow hover:shadow-xl cursor-pointer">
+
+        <img src="https://via.placeholder.com/300x200/8B0000/fff?text=LEVEL+UP+PASS" class="w-full h-40 object-cover">
+
+        <div class="p-4 text-center">
+
+          <h3 class="font-bold">LEVEL UP PASS</h3>
+
+        </div>
+
+      </div>
+
+
+
+      <div onclick="window.location.href='weekly-lite.html'" class="bg-white rounded-2xl overflow-hidden shadow hover:shadow-xl cursor-pointer">
+
+        <img src="https://via.placeholder.com/300x200/8B0000/fff?text=Weekly+Lite" class="w-full h-40 object-cover">
+
+        <div class="p-4 text-center">
+
+          <h3 class="font-bold">Weekly Lite</h3>
+
+        </div>
+
+      </div>
+
+
+
+      <div onclick="window.location.href='indonesia.html'" class="bg-white rounded-2xl overflow-hidden shadow hover:shadow-xl cursor-pointer">
+
+        <img src="https://via.placeholder.com/300x200/8B0000/fff?text=Indonesia+TopUp" class="w-full h-40 object-cover">
+
+        <div class="p-4 text-center">
+
+          <h3 class="font-bold">Indonesia TopUp</h3>
+
+        </div>
+
+      </div>
+
+
+
+    </div>
+
+    <!-- Latest Orders -->
+    <div class="mt-12">
+      <h2 class="text-2xl font-bold mb-6">Latest Orders</h2>
+      <div id="latest-orders" class="bg-white rounded-2xl shadow p-8 text-center text-gray-500">
+        অর্ডার আসার পর এখানে দেখাবে
+      </div>
+    </div>
+
+  </div>
+
+<script>
+function goToTopup() {
+  window.location.href = "topup.html";
+}
+</script>
+
+<script type="module">
+
+import { auth } from "./firebase.js";
+
+import {
+  onAuthStateChanged,
+  signOut
+} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js";
+
+const authButtons = document.getElementById("authButtons");
+
+onAuthStateChanged(auth, (user) => {
+
+  if (user) {
+
+    authButtons.innerHTML = `
+      <a href="dashboard.html"
+         class="px-4 py-2 bg-red-600 text-white rounded-lg font-medium hover:bg-red-700">
+         Dashboard
+      </a>
+
+      <button id="logoutBtn"
+         class="px-4 py-2 bg-gray-100 rounded-lg font-medium hover:bg-gray-200">
+         Logout
+      </button>
+    `;
+
+    document.getElementById("logoutBtn").addEventListener("click", async () => {
+
+      await signOut(auth);
+
+      alert("Logout Successful");
+
+      window.location.href = "login.html";
+
+    });
+
+  }
+
+});
+
+</script>
+
+</body>
+</html>

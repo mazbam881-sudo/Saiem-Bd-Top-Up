@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Weekly - Saiem Bd Top Up</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<style>
+
+body{
+background:#f4f4f4;
+font-family:Arial,sans-serif;
+}
+
+.package-card{
+border:2px solid #e5e7eb;
+border-radius:12px;
+padding:15px;
+cursor:pointer;
+transition:.3s;
+background:#fff;
+}
+
+.package-card:hover{
+border-color:#dc2626;
+transform:translateY(-2px);
+}
+
+.package-card input{
+display:none;
+}
+
+.package-card.selected{
+border-color:#dc2626;
+background:#fff5f5;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- Header -->
+
+<header class="bg-white shadow">
+
+<div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+
+
+<div class="flex items-center gap-3">
+
+
+<div class="bg-black text-white px-4 py-2 rounded font-bold">
+
+Saiem Bd Top Up
+
+</div>
+
+
+<h1 class="text-2xl font-bold text-red-600">
+
+Saiem Bd Top Up
+
+</h1>
+
+
+</div>
+
+
+<div class="flex gap-2">
+
+<a href="register.html"
+class="px-4 py-2 bg-gray-100 rounded-lg font-medium">
+
+Register
+
+</a>
+
+
+<a href="login.html"
+class="px-4 py-2 bg-red-600 text-white rounded-lg font-medium">
+
+Login
+
+</a>
+
+
+</div>
+
+
+</div>
+
+</header>
+
+
+
+<!-- Banner -->
+
+<div class="max-w-6xl mx-auto mt-6 px-4">
+
+<img
+src="https://wallpapercave.com/wp/wp5128415.jpg"
+class="rounded-xl w-full h-56 object-cover">
+
+</div>
+
+
+
+<!-- Title -->
+
+<div class="max-w-6xl mx-auto px-4 mt-8">
+
+<h2 class="text-3xl font-bold">
+
+Weekly Package
+
+</h2>
+
+
+<p class="text-gray-500 mt-1">
+
+Select Weekly Recharge Package
+
+</p>
+
+
+</div>
+
+
+
+<!-- Weekly Package -->
+
+
+<div class="max-w-6xl mx-auto px-4 mt-6">
+
+
+<h3 class="text-xl font-bold mb-4">
+
+📦 Weekly Packages
+
+</h3>
+
+
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+
+
+
+<label class="package-card">
+
+<input type="radio" name="package">
+
+
+<div class="flex justify-between items-center">
+
+<div>
+
+<h4 class="font-bold">
+Weekly
+</h4>
+
+<p class="text-gray-500 text-sm">
+Free Fire
+</p>
+
+</div>
+
+
+<span class="text-red-600 font-bold">
+160৳
+</span>
+
+
+</div>
+
+</label>
+
+
+
+<label class="package-card">
+
+<input type="radio" name="package">
+
+
+<div class="flex justify-between items-center">
+
+<h4 class="font-bold">
+Weekly Lite
+</h4>
+
+
+<span class="text-red-600 font-bold">
+60৳
+</span>
+
+
+</div>
+
+</label>
+
+
+
+<label class="package-card">
+
+<input type="radio" name="package">
+
+
+<div class="flex justify-between items-center">
+
+<h4 class="font-bold">
+Weekly + Monthly
+</h4>
+
+
+<span class="text-red-600 font-bold">
+935৳
+</span>
+
+
+</div>
+
+</label>
+
+
+
+</div> 
+<!-- UID Section -->
+
+<div class="bg-white rounded-xl shadow p-6 mt-10">
+
+<h3 class="text-xl font-bold mb-5">
+Enter Game UID
+</h3>
+
+
+<input
+type="number"
+placeholder="Enter Free Fire UID"
+class="w-full border rounded-lg p-3 outline-none focus:border-red-500">
+
+
+<button
+class="w-full mt-4 bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg font-bold">
+
+Click To Get Player Name
+
+</button>
+
+
+<div class="mt-5">
+
+<label class="font-semibold">
+Player Name
+</label>
+
+
+<div class="border rounded-lg p-3 mt-2 bg-gray-100 text-gray-500">
+
+Player name will appear here...
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+<!-- Payment Method -->
+
+<div class="bg-white rounded-xl shadow p-6 mt-8">
+
+
+<h3 class="text-xl font-bold mb-5">
+
+Payment Method
+
+</h3>
+
+
+
+<div class="grid grid-cols-2 gap-4">
+
+
+<label class="package-card">
+
+<input type="radio" name="payment" checked>
+
+
+<div class="text-center">
+
+<i class="fas fa-wallet text-3xl text-red-600 mb-2"></i>
+
+<h4 class="font-bold">
+
+Wallet Pay
+
+</h4>
+
+
+</div>
+
+
+</label>
+
+
+
+
+<label class="package-card">
+
+<input type="radio" name="payment">
+
+
+<div class="text-center">
+
+<i class="fas fa-bolt text-3xl text-blue-600 mb-2"></i>
+
+
+<h4 class="font-bold">
+
+Auto Payment
+
+</h4>
+
+
+</div>
+
+
+</label>
+
+
+
+</div>
+
+
+
+<div class="mt-6 p-4 rounded-lg bg-gray-100 flex justify-between">
+
+<span>
+Wallet Balance
+</span>
+
+
+<strong>
+0৳
+</strong>
+
+
+</div>
+
+
+
+<button
+class="w-full mt-6 bg-red-600 hover:bg-red-700 text-white py-4 rounded-lg text-lg font-bold">
+
+BUY NOW
+
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+<script>
+
+
+const cards=document.querySelectorAll('.package-card');
+
+
+cards.forEach(card=>{
+
+
+card.addEventListener('click',()=>{
+
+
+if(card.querySelector("input[name='package']")){
+
+
+document.querySelectorAll("input[name='package']").forEach(r=>{
+
+
+r.closest('.package-card').classList.remove('selected');
+
+
+});
+
+
+card.classList.add('selected');
+
+
+card.querySelector('input').checked=true;
+
+
+}
+
+
+});
+
+
+});
+
+
+</script>
+
+
+</body>
+
+</html>
